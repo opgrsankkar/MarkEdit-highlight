@@ -8,4 +8,6 @@ Example: `==highlighted text==`, you can simply select the text and hit `=` twic
 
 Copy [dist/markedit-highlight.js](dist/markedit-highlight.js?raw=true) to `~/Library/Containers/app.cyan.markedit/Data/Documents/scripts/`.
 
-You can also run `yarn install && yarn build` to build and deploy the script.
+To build from source, use a Node.js version supported by Vite (20.19+ or 22.12+) and run `npm ci && npm run build`. This writes the bundle to `dist/`.
+
+On macOS, `npm run install:local` builds the bundle and copies it into MarkEdit’s scripts folder.

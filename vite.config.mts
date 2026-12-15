@@ -1,4 +1,6 @@
 import { defineConfig } from 'vite';
 import { defaultViteConfig } from 'markedit-vite';
 
-export default defineConfig(defaultViteConfig());
+export default defineConfig(({ mode }) => defaultViteConfig({
+  copyDistFile: mode === 'local-install',
+}));
