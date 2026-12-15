@@ -5,7 +5,10 @@
   "scripts": {
     "build": "vite build",
     "reload": "osascript -e 'quit app \"MarkEdit\"' -e 'delay 1' -e 'launch app \"MarkEdit\"'",
-    "uninstall": "rm ~/Library/Containers/app.cyan.markedit/Data/Documents/scripts/$(node -p \"require('./package.json').name\").js"
+    "uninstall": "rm ~/Library/Containers/app.cyan.markedit/Data/Documents/scripts/$(node -p \"require('./package.json').name\").js",
+    "install:local": "vite build --mode local-install",
+    "test": "npm run build && node --test",
+    "typecheck": "tsc --noEmit"
   },
   "license": "MIT",
   "devDependencies": {
@@ -14,9 +17,12 @@
     "@codemirror/view": "^6.0.0",
     "@lezer/markdown": "^1.0.0",
     "@types/node": "^22.0.0",
-    "markedit-api": "https://github.com/MarkEdit-app/MarkEdit-api#v0.6.0",
-    "markedit-vite": "https://github.com/MarkEdit-app/MarkEdit-vite#v0.1.0",
+    "markedit-api": "https://codeload.github.com/MarkEdit-app/MarkEdit-api/tar.gz/8525fcdf7c39b2bb561b1902f47fa42304111dfb",
+    "markedit-vite": "^0.7.0",
     "typescript": "^5.0.0",
-    "vite": "^5.0.0"
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }
